@@ -1,6 +1,6 @@
 {
-    "name": "kioskweb",
-    "short_name": "kioskweb",
+    "name": "SMEC-Kiosk",
+    "short_name": "SMEC-Kiosk",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

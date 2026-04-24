@@ -23,8 +23,9 @@ class BootReceiver : BroadcastReceiver() {
         val action = intent?.action ?: return
         if (
             action != Intent.ACTION_BOOT_COMPLETED &&
-            action != "android.intent.action.QUICKBOOT_POWERON" &&
-            action != "com.htc.intent.action.QUICKBOOT_POWERON"
+            action != Intent.ACTION_SCREEN_ON &&
+            action != Intent.ACTION_USER_PRESENT &&
+            action != "android.intent.action.QUICKBOOT_POWERON"
         ) {
             return
         }
