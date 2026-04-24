@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="boot_wake_notification_title">kioskweb</string>
+    <string name="boot_wake_notification_title">SMEC-Kiosk</string>
 </resources>
